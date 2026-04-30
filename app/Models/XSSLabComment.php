@@ -8,15 +8,15 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 /**
  * Model XssLabComment
- * 
+ *
  * KHUSUS untuk demo Stored XSS di Lab Hari 4
- * 
+ *
  * Perbedaan dengan Comment (untuk ticket):
  * - Menggunakan author_name (tanpa auth)
  * - Tabel terpisah: xss_lab_comments
  * - Bisa di-reset untuk demo ulang
  */
-class XssLabComment extends Model
+class XSSLabComment extends Model
 {
     use HasFactory;
 
